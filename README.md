@@ -40,6 +40,8 @@ night_job:   kernels, console homebrew, audio synthesis
 
 | Project | What it is | |
 |---|---|---|
+| [**AnyTogether**](https://github.com/AnyTogether) | Play the PS5 games you own on Mac, PC and phone, together with friends. Engine port based on AnyPS5, console-style launchers, a phone controller app and online play. Open source | ![](https://img.shields.io/github/stars/AnyTogether/AnyPS5-ARM?style=flat-square&color=5b5fa8&labelColor=0d0b1f) |
+| [**AnyDev Studio**](https://github.com/AnyDevStudio) | Desktop studio for PS5 homebrew: drag a scene together, press one button, get a PS5 package. Built on AnyDevKit, open source, in early development | ![](https://img.shields.io/github/stars/AnyDevStudio/AnyDevKit-Studio?style=flat-square&color=5b5fa8&labelColor=0d0b1f) |
 | [**ARM Hobby OS**](https://github.com/utkuhalis/ARM-Hobby-Operating-System) | Minimal AArch64 kernel running on QEMU `virt` and Raspberry Pi 5 | ![](https://img.shields.io/github/stars/utkuhalis/ARM-Hobby-Operating-System?style=flat-square&color=5b5fa8&labelColor=0d0b1f) |
 | [**ps3-homebrew**](https://github.com/utkuhalis/ps3-homebrew) | Flight simulator for PS3 written straight against the RSX with PSL1GHT. Own renderer, flight model, audio synth and asset pipeline, no engine | ![](https://img.shields.io/github/stars/utkuhalis/ps3-homebrew?style=flat-square&color=5b5fa8&labelColor=0d0b1f) |
 | [**rs7-v8-simulator**](https://github.com/utkuhalis/rs7-v8-simulator) | Real-time procedural Audi RS7 V8 engine & exhaust sound synthesizer | ![](https://img.shields.io/github/stars/utkuhalis/rs7-v8-simulator?style=flat-square&color=5b5fa8&labelColor=0d0b1f) |
