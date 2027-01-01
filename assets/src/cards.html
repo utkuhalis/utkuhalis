@@ -1,0 +1,33 @@
+<!doctype html><meta charset="utf-8"><title>Project cards</title>
+<style>
+@font-face{font-family:Mona;src:url(fonts/MonaText-Regular.ttf);font-weight:400}
+@font-face{font-family:Mona;src:url(fonts/MonaText-Semi.ttf);font-weight:600}
+@font-face{font-family:"Mona Wide";src:url(fonts/MonaWide-Heavy.ttf);font-weight:800}
+*{box-sizing:border-box;margin:0}
+body{background:#030712;color:#f9fafb;font:400 16px/1.38 Mona,sans-serif;font-variant-ligatures:none}
+article{display:none;position:relative;overflow:hidden;background:#030712}
+article:target{display:block}
+h2{font:800 23px/1.15 "Mona Wide";letter-spacing:-.03em}
+p{color:#d1d5db;text-wrap:balance}
+.s{width:418px;height:330px}
+.s img{display:block;width:418px;height:228px;object-fit:cover}
+.s div{padding:13px 18px}
+.s p{margin-top:4px;font-size:17px;line-height:1.33}
+.big h2{font-size:38px;line-height:1;letter-spacing:-.045em}
+#a{width:852px;height:400px}
+#a div{position:absolute;left:32px;top:34px;width:250px}
+#a p{font-size:18px;line-height:1.4;margin-top:16px}
+#a .l{position:absolute;left:344px;top:34px;width:690px}
+#a .ph{position:absolute;left:84px;top:198px;width:250px;border-radius:20px;border:7px solid #1f2937;box-shadow:0 14px 34px rgba(3,7,18,.75)}
+#am{width:396px;height:480px}
+#am div{position:absolute;left:24px;right:24px;top:28px}
+#am p{font-size:18px;line-height:1.4;margin-top:13px}
+#am .l{position:absolute;left:24px;top:152px;width:500px}
+#am .ph{position:absolute;right:20px;top:312px;width:212px;border-radius:17px;border:6px solid #1f2937;box-shadow:0 14px 34px rgba(3,7,18,.75)}
+</style>
+<article id="a" class="big"><img class="l" src="shots/launcher.jpg"><img class="ph" src="shots/phone.jpg"><div><h2>Any&shy;Together</h2><p>Play the PS5 games you own on Mac, PC and phone, with your friends.</p></div></article>
+<article id="am" class="big"><img class="l" src="shots/launcher.jpg"><img class="ph" src="shots/phone.jpg"><div><h2>AnyTogether</h2><p>Play the PS5 games you own on Mac, PC and phone, with your friends.</p></div></article>
+<article id="s" class="s"><img src="shots/studio.jpg"><div><h2>AnyDevKit Studio</h2><p>Drag a scene together, press one button, get a PS5 package.</p></div></article>
+<article id="p" class="s"><img src="shots/ps3.jpg"><div><h2>Basic Water</h2><p>A PS3 flight simulator with its own renderer, flight model and audio.</p></div></article>
+<article id="o" class="s"><img src="shots/arm-os.jpg"><div><h2>Hobby ARM OS</h2><p>An AArch64 kernel with its own desktop, browser and network stack.</p></div></article>
+<article id="r" class="s"><img src="shots/rs7.jpg"><div><h2>RS7 V8 simulator</h2><p>Engine and exhaust sound, synthesized in real time without samples.</p></div></article>
